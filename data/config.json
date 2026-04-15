@@ -1,0 +1,5 @@
+{
+  "DATA_DIR": "data/transcripts",
+  "MODEL": "TheChola/whisper-large-v3-turbo-german-faster-whisper",
+  "PODCAST_LIST_FILE": "podcast_table.csv"
+}
